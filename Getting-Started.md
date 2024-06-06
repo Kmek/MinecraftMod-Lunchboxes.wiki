@@ -25,4 +25,4 @@ Shift + right click to open the lid on the Lunchbox block, showing the items sto
 
 ## Step 5: Pick Up Lunchbox
 Whether the lid is open or closed, the Lunchbox can be recollected by either breaking the block or with ctrl + right click. 
-
+The Lunchbox inventory will be saved inside of the item, so it can be accessed again the next time it is placed down. 

@@ -2,9 +2,10 @@
 
 | Mod Version                                                                       | 1.19.4  | 1.19.3  | 1.18.2  |
 | :-------------------------------------------------------------------------------: | :-----: | :-----: | :-----: |
-| [0.1.0](https://github.com/Kmek/MinecraftMod-Lunchboxes/wiki/Roadmap#010)         | x       | x       | WIP     |
-| [alpha-v1](https://github.com/Kmek/MinecraftMod-Lunchboxes/wiki/Roadmap#alpha-v1) | n/a     | x       | n/a     |
+| [0.1.0](https://github.com/Kmek/MinecraftMod-Lunchboxes/wiki/Roadmap#010)         | 🟢     | 🟢      | 🟠     |
+| [alpha-v1](https://github.com/Kmek/MinecraftMod-Lunchboxes/wiki/Roadmap#alpha-v1) | ✖️     | 🟢      | ✖️     |
 
+*Key: 🟢 = Released, 🟠 = work in progress, ✖️ = doesn't exist*
 
 ## 0.1.0
 - all 16 wool variant lunchboxes
